@@ -52,13 +52,13 @@ License: GPL-3.0-or-later
 Contributor: GemmaTuron
 Incorporation Date: '2026-08-06'
 Last Packaging Date: '2026-11-24'
-Release: v3.0.0
+Release: v1.0.0
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos3f8h.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos3f8h
 Docker Architecture:
   - AMD64
   - ARM64
-Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos3f8h_v3.sif
+Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos3f8h_v1.sif
 Model Size: 700.0
 Environment Size: 3609.0
 Image Size: 1543.56
